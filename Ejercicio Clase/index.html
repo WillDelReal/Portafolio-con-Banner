@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portafolio / Hoja de Vida – Wilson Del Real</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <div class="logo">WillDelReal</div>
+    <ul class="menu">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#sobre">Sobre mí</a></li>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <a class="btn" href="#contacto">Contáctame</a>
+  </nav>
+
+  <!-- HERO / BANNER (imagen 1980x550 como background) -->
+  <header id="inicio" class="banner">
+    <div class="banner-texto">
+      <h1>Creatividad para que tu marca destaque sin ser cringe</h1>
+      <p>Menos teorías de gurús, más ideas que sí funcionan.</p>
+      <div class="cta-group">
+        <a class="btn-primario" href="#proyectos">Ver proyectos</a>
+        <a class="btn-secundario" href="#sobre">Sobre mí</a>
+      </div>
+    </div>
+  </header>
+  <main>
+
+    <!-- SOBRE MÍ -->
+    <section id="sobre" class="container panel">
+      <h2>Perfil</h2>
+      <p>
+        Estudiante de Publicidad y Marketing Digital enfocado en estrategias digitales y gestión de redes sociales. Destaco en diseño y fotografía, creando contenido visual estratégico para Instagram, Facebook y TikTok. Interesado en potenciar la presencia digital de las marcas mediante contenido creativo y análisis de engagement.
+    </section>
+
+    <!-- SERVICIOS -->
+    <section id="servicios" class="container panel">
+      <h2>Mis Servicios</h2>
+      <div class="tarjetas">
+        <article class="card">
+          <h3>Estrategias de campaña</h3>
+          <p>Desarrollo estrategias comprometidas con las marcas y lenguaje de comunicación.</p>
+        </article>
+        <article class="card">
+          <h3>Branding</h3>
+          <p>Construyo identidades visuales coherentes y memorables con guías de estilo completas.</p>
+        </article>
+        <article class="card">
+          <h3>Marketing Digital</h3>
+          <p>Estrategias visuales que potencian el alcance y la conversión en redes sociales.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- HABILIDADES (TABLA) -->
+    <section class="container panel">
+      <h2>Habilidades y Herramientas</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Habilidad</th>
+            <th>Nivel</th>
+            <th>Experiencia</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Estrategias y Creatividad</td>
+            <td>Alta</td>
+            <td>3 años</td>
+          </tr>
+          <tr>
+            <td>Photoshop / Illustrator</td>
+            <td>Alto</td>
+            <td>3 años</td>
+          </tr>
+          <tr>
+            <td>Analisis de Marca</td>
+            <td>Intermedio</td>
+            <td>2 años</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- PROYECTOS (EJEMPLO CON IMÁGENES Y LISTA) -->
+    <section id="proyectos" class="container panel">
+      <h2>Proyectos</h2>
+      <div class="grid">
+        <article class="card">
+          <img src="img/Akriila Poster.jpg" alt="Miniatura del Proyecto 1">
+          <div class="card-content">
+            <h3>Poster Musical</h3>
+            <ol>
+              <li>Diseño Maximalista.</li>
+              <li>Diseño Tour Internacional.</li>
+              <li>Teoria del color y grillas.</li>
+            </ol>
+          </div>
+        </article>
+        <article class="card">
+          <img src="img/Fotoloscuates.JPG" alt="Miniatura del Proyecto 2">
+          <div class="card-content">
+            <h3>Proyecto Fotografico Los Cuates</h3>
+            <ol>
+              <li>Fotografia coherente.</li>
+              <li>Organización del espacio.</li>
+              <li>Manejo de camara e iluminación.</li>
+            </ol>
+          </div>
+        </article>
+        <article class="card">
+          <img src="img/Infografia café.jpg" alt="Miniatura del Proyecto 3">
+          <div class="card-content">
+            <h3>Proyecto Infografia Café Colombiano</h3>
+            <ol>
+              <li>Diseño centrado en la información.</li>
+              <li>Cultura del café en Colombia.</li>
+              <li>Reconocimiento a la historia.</li>
+            </ol>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACTO + REDES -->
+    <section id="contacto" class="container panel">
+      <h2>Contáctame</h2>
+      <form class="contact-form">
+        <div class="field">
+          <label for="nombre">Nombre</label>
+          <input id="nombre" type="text" placeholder="Tu nombre completo" required />
+        </div>
+
+        <div class="field">
+          <label for="email">Correo</label>
+          <input id="email" type="email" placeholder="tunombre@correo.com" required />
+        </div>
+
+        <div class="field full">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" rows="4" placeholder="Escribe tu mensaje..." required></textarea>
+        </div>
+
+        <div class="actions">
+          <button type="submit" class="btn-primario">Enviar</button>
+        </div>
+      </form>
+
+      <div class="redes">
+        <a class="social fb" href="#" aria-label="Facebook">Facebook</a>
+        <a class="social ig" href="#" aria-label="Instagram">Instagram</a>
+        <a class="social tk" href="#" aria-label="TikTok">TikTok</a>
+        <a class="social be" href="#" aria-label="Behance">Behance</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    © <span id="year"></span> Portafolio de Nombre Apellido. Todos los derechos reservados.
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
